@@ -1,122 +1,122 @@
 [
  {
   "rank": 1,
-  "team": "OnlyFannins",
-  "manager": "Anthony",
-  "score": 87.3,
-  "record": "8-3-0",
-  "pf": 1612.98,
-  "form": 155.33,
-  "blurb": "8-3 with 1612.98 PF (#1 in the league). The team everyone is chasing."
+  "team": "The Man in Jahmyrror",
+  "manager": "Joshua",
+  "score": 80.5,
+  "record": "10-2-0",
+  "pf": 1689.62,
+  "form": 128.98,
+  "blurb": "10-2 with 1689.62 PF (#4 in the league). The team everyone is chasing."
  },
  {
   "rank": 2,
-  "team": "The Man in Jahmyrror",
-  "manager": "Joshua",
-  "score": 81,
-  "record": "9-2-0",
-  "pf": 1542.9,
-  "form": 145.81,
-  "blurb": "Hottest stretch around: 145.81 per game over the last two. Last out: W 111.24-87.80."
+  "team": "Bijan in the Nico Time",
+  "manager": "ABMCommissioner",
+  "score": 80.1,
+  "record": "8-4-0",
+  "pf": 1702.02,
+  "form": 143.61,
+  "blurb": "Hottest stretch around: 143.61 per game over the last two. Last out: W 168.80-167.42."
  },
  {
   "rank": 3,
-  "team": "Bijan in the Nico Time",
-  "manager": "ABMCommissioner",
-  "score": 69.6,
-  "record": "7-4-0",
-  "pf": 1533.22,
-  "form": 138.07,
-  "blurb": "7-4, 1533.22 PF (#4). Coming off a 118.42-point win."
+  "team": "OnlyFannins",
+  "manager": "Anthony",
+  "score": 79.2,
+  "record": "9-3-0",
+  "pf": 1742,
+  "form": 124.06,
+  "blurb": "9-3, 1742.00 PF (#1). Coming off a 129.02-point win."
  },
  {
   "rank": 4,
   "team": "Brock Tuah",
   "manager": "Ronald (co-manager: ctay)",
-  "score": 59.6,
-  "record": "6-5-0",
-  "pf": 1554.22,
-  "form": 119.19,
-  "blurb": "6-5, 1554.22 PF (#2). Coming off a 104.00-point loss."
+  "score": 72,
+  "record": "6-6-0",
+  "pf": 1721.64,
+  "form": 135.71,
+  "blurb": "1721.64 PF is #2 in the league, but the record says 6-6. The points are there; the luck isn't."
  },
  {
   "rank": 5,
-  "team": "Backshots R Us!",
-  "manager": "Adrian",
-  "score": 46.9,
-  "record": "6-5-0",
-  "pf": 1428.56,
-  "form": 113.68,
-  "blurb": "6-5 on just 1428.56 PF (#6). Wins are wins, but the schedule has been kind."
+  "team": "Love Thy Nabers",
+  "manager": "mark",
+  "score": 71.1,
+  "record": "6-6-0",
+  "pf": 1623.28,
+  "form": 153.3,
+  "blurb": "Hottest stretch around: 153.30 per game over the last two. Last out: W 187.24-91.16."
  },
  {
   "rank": 6,
-  "team": "Love Thy Nabers",
-  "manager": "mark",
-  "score": 45.7,
-  "record": "5-6-0",
-  "pf": 1436.04,
-  "form": 117.94,
-  "blurb": "5-6, 1436.04 PF (#5). Coming off a 119.36-point win."
+  "team": "Backshots R Us!",
+  "manager": "Adrian",
+  "score": 66.7,
+  "record": "7-5-0",
+  "pf": 1595.12,
+  "form": 137.96,
+  "blurb": "Hottest stretch around: 137.96 per game over the last two. Last out: W 166.56-83.06."
  },
  {
   "rank": 7,
-  "team": "BK The King",
-  "manager": "Brian",
-  "score": 44.6,
-  "record": "5-6-0",
-  "pf": 1367.56,
-  "form": 128.58,
-  "blurb": "5-6, 1367.56 PF (#8). Coming off a 129.60-point win."
+  "team": "King of Onlyfannins 🤴🤴",
+  "manager": "dylan",
+  "score": 50.1,
+  "record": "7-5-0",
+  "pf": 1432.58,
+  "form": 125.77,
+  "blurb": "7-5 on just 1432.58 PF (#9). Wins are wins, but the schedule has been kind."
  },
  {
   "rank": 8,
-  "team": "I Can’t Hear Shit",
-  "manager": "Benedetto",
-  "score": 43.8,
-  "record": "3-8-0",
-  "pf": 1285.46,
-  "form": 159.49,
-  "blurb": "Hottest stretch around: 159.49 per game over the last two. Last out: W 154.06-119.10."
+  "team": "The Josh Allen Red Rockets",
+  "manager": "Antonio",
+  "score": 44.2,
+  "record": "5-7-0",
+  "pf": 1530.1,
+  "form": 108.25,
+  "blurb": "5-7, averaging 108.25 over the last two (#11 in form). Time to tinker."
  },
  {
   "rank": 9,
-  "team": "King of Onlyfannins 🤴🤴",
-  "manager": "dylan",
-  "score": 42.8,
-  "record": "6-5-0",
-  "pf": 1299.38,
-  "form": 129.12,
-  "blurb": "6-5 on just 1299.38 PF (#9). Wins are wins, but the schedule has been kind."
+  "team": "BK The King",
+  "manager": "Brian",
+  "score": 43.9,
+  "record": "5-7-0",
+  "pf": 1474.8,
+  "form": 118.42,
+  "blurb": "5-7, averaging 118.42 over the last two (#10 in form). Time to tinker."
  },
  {
   "rank": 10,
-  "team": "The Josh Allen Red Rockets",
-  "manager": "Antonio",
-  "score": 39.1,
-  "record": "5-6-0",
-  "pf": 1410.56,
-  "form": 107.63,
-  "blurb": "5-6, averaging 107.63 over the last two (#11 in form). Time to tinker."
+  "team": "Oldest Team on Earth",
+  "manager": "Chris",
+  "score": 35.6,
+  "record": "4-8-0",
+  "pf": 1399.42,
+  "form": 120.37,
+  "blurb": "4-8, 1399.42 PF (#10). Coming off a 124.84-point loss."
  },
  {
   "rank": 11,
-  "team": "Oldest Team on Earth",
-  "manager": "Chris",
-  "score": 32.3,
-  "record": "4-7-0",
-  "pf": 1274.58,
-  "form": 126.41,
-  "blurb": "4-7, 1274.58 PF (#11). Coming off a 115.90-point win."
+  "team": "I Can’t Hear Shit",
+  "manager": "Benedetto",
+  "score": 31.4,
+  "record": "3-9-0",
+  "pf": 1376.62,
+  "form": 122.61,
+  "blurb": "3-9, 1376.62 PF (#11). Coming off a 91.16-point loss."
  },
  {
   "rank": 12,
   "team": "Goldie",
   "manager": "Jeff",
-  "score": 7.3,
-  "record": "2-9-0",
-  "pf": 1190.26,
-  "form": 101.31,
-  "blurb": "2-9, averaging 101.31 over the last two (#12 in form). Time to tinker."
+  "score": 6.7,
+  "record": "2-10-0",
+  "pf": 1273.32,
+  "form": 85.43,
+  "blurb": "2-10, averaging 85.43 over the last two (#12 in form). Time to tinker."
  }
 ]
